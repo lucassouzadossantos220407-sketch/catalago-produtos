@@ -1,16 +1,40 @@
-# React + Vite
+# Catálogo de Produtos
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicação front-end em React que exibe um catálogo de produtos e permite cadastrar novos itens.
 
-Currently, two official plugins are available:
+## Funcionalidades
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Listagem de produtos em cards
+- Carregamento inicial simulado, com a mensagem "Carregando..."
+- Cadastro de produtos com nome, preço e descrição obrigatórios
 
-## React Compiler
+## Tecnologias
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- CSS
 
-## Expanding the ESLint configuration
+## Conceitos aplicados
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Componentes reutilizáveis com props
+- Estado com `useState`
+- Ciclo de vida com `useEffect` e `setTimeout`
+- Formulário controlado
+- Renderização de listas com `.map()`
+
+## Como rodar
+
+É necessário ter o [Node.js](https://nodejs.org) instalado.
+
+```bash
+git https://github.com/lucassouzadossantos220407-sketch/catalago-produtos.git
+cd catalogo-produtos
+npm install
+npm run dev
+```
+
+Depois, abra no navegador o endereço mostrado no terminal (geralmente `http://localhost:5173`).
+
+## Observação
+
+Os dados são mockados e ficam apenas na memória: ao recarregar a página, os produtos cadastrados são perdidos.
